@@ -28,12 +28,17 @@ class Content extends React.Component {
     return (
       <ul>
         { conteudos.map((cont, index) => (
-            <div key={index}>
-                <li> Eu {cont.status} o conteúdo {cont.nome} no bloco {cont.bloco}</li>
-            </div>
-        ))
-
-        }
+          <div key={ index }>
+            <li>
+              Eu
+              {cont.status}
+              o conteúdo
+              {cont.nome}
+              no bloco
+              {cont.bloco}
+            </li>
+          </div>
+        ))}
       </ul>
     );
   }
